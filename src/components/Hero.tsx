@@ -31,21 +31,21 @@ const Hero = () => {
   };
 
   return (
-    <div className="min-h-screen w-full bg-gradient-to-r from-gray-200 via-[#1F1E1E] to-black flex items-center justify-center overflow-hidden relative">
+    <div className="min-h-screen w-full bg-gradient-to-r from-[#D4B78F] via-[#1F1E1E] to-black flex items-center justify-center overflow-hidden relative">
       {/* Mobile Layout: Full screen background with overlay content */}
       <div className="block md:hidden relative w-full h-screen">
         {/* Background Image */}
         <div className="absolute inset-0 z-0">
           <Image
-            src="https://images.unsplash.com/photo-1587947330318-88fcd9055420?q=80&w=1417&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+            src="/hero.png"
             alt="Premium Collection"
             fill
             className="object-cover"
             sizes="100vw"
             priority
           />
-          {/* Dark overlay for better text readability */}
-          <div className="absolute inset-0 bg-black/50 z-10"></div>
+          {/* Darker overlay for better text readability */}
+          <div className="absolute inset-0 bg-black/70 z-10"></div>
         </div>
 
         {/* Content overlay */}
@@ -96,7 +96,7 @@ const Hero = () => {
               <div className="w-16 h-[1px] bg-gradient-to-r from-[#D4B78F] to-transparent mb-6 mx-auto"></div>
 
               <p
-                className={`text-gray-200 text-sm leading-relaxed mb-8 max-w-xs mx-auto ${cormorant.className}`}
+                className={`text-gray-200 text-xl leading-relaxed mb-8 max-w-xs mx-auto ${cormorant.className}`}
                 style={{ fontWeight: 300 }}
               >
                 Exquisite pieces that transcend time, crafted with unparalleled
@@ -121,7 +121,7 @@ const Hero = () => {
                 }}
                 whileTap={{ scale: 0.98 }}
               >
-                <Link href={'#collection'}>Discover Collection</Link>
+                <Link href={"#collection"}>Discover Collection</Link>
                 <ArrowRight className="w-4 h-4 transition-transform duration-500" />
               </motion.button>
             </motion.div>
@@ -147,9 +147,9 @@ const Hero = () => {
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.8, ease: "easeOut" }}
         >
-          <div className="absolute top-[-10px] left-[-10px] w-[calc(100%+20px)] h-[calc(100%+20px)] border border-[rgba(255,255,255,0.1)] z-10"></div>
+          <div className="absolute top-[-10px] left-[-10px] w-[calc(100%+20px)] h-[calc(100%+20px)] z-10"></div>
           <Image
-            src="https://images.unsplash.com/photo-1587947330318-88fcd9055420?q=80&w=1417&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+            src="/hero.png"
             alt="Premium Collection"
             fill
             className="object-cover shadow-2xl"
@@ -238,7 +238,7 @@ const Hero = () => {
               }}
               whileTap={{ scale: 0.98 }}
             >
-              <Link href={'#collection'}>Discover Collection</Link>
+              <Link href={"#collection"}>Discover Collection</Link>
               <ArrowRight className="w-4 h-4 transition-transform duration-500" />
             </motion.button>
           </motion.div>
@@ -257,7 +257,7 @@ const Hero = () => {
           >
             <div className="absolute top-[-10px] left-[-10px] w-[calc(100%+20px)] h-[calc(100%+20px)] border border-[rgba(255,255,255,0.1)] z-10"></div>
             <Image
-              src="https://images.unsplash.com/photo-1587947330318-88fcd9055420?q=80&w=1417&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              src="/hero.png"
               alt="Premium Collection"
               fill
               className="object-cover shadow-2xl"
@@ -346,7 +346,7 @@ const Hero = () => {
                 }}
                 whileTap={{ scale: 0.98 }}
               >
-                <Link href={'#collection'}>Discover Collection</Link>
+                <Link href={"#collection"}>Discover Collection</Link>
                 <ArrowRight className="w-4 h-4 transition-transform duration-500" />
               </motion.button>
             </motion.div>

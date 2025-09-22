@@ -4,6 +4,7 @@ import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
 import { ChevronLeft, ChevronRight, ArrowRight } from "lucide-react";
 import { Playfair_Display, Cormorant } from "next/font/google";
+import Link from "next/link";
 
 const playfair = Playfair_Display({
   subsets: ["latin"],
@@ -241,17 +242,18 @@ const FeaturedCollection = () => {
                             {collections[currentSlide].price}
                           </p>
                         </div>
-
-                        <motion.button
-                          className="group px-6 py-2.5 text-xs font-light tracking-[0.15em] uppercase border border-[#D4B78F]/30 text-[#D4B78F] transition-all duration-500 flex items-center gap-3 hover:border-[#D4B78F] hover:gap-4"
-                          whileHover={{
-                            boxShadow: "0 0 15px rgba(212, 183, 143, 0.15)",
-                          }}
-                          whileTap={{ scale: 0.98 }}
-                        >
-                          View Collection
-                          <ArrowRight className="w-4 h-4 transition-transform duration-500" />
-                        </motion.button>
+                        <Link href={"#collection"}>
+                          <motion.button
+                            className="group px-6 py-2.5 text-xs font-light tracking-[0.15em] uppercase border border-[#D4B78F]/30 text-[#D4B78F] transition-all duration-500 flex items-center gap-3 hover:border-[#D4B78F] hover:gap-4"
+                            whileHover={{
+                              boxShadow: "0 0 15px rgba(212, 183, 143, 0.15)",
+                            }}
+                            whileTap={{ scale: 0.98 }}
+                          >
+                            View Collection
+                            <ArrowRight className="w-4 h-4 transition-transform duration-500" />
+                          </motion.button>
+                        </Link>
                       </motion.div>
                     </div>
                   </div>
@@ -350,17 +352,18 @@ const FeaturedCollection = () => {
                           {collections[currentSlide].price}
                         </p>
                       </div>
-
-                      <motion.button
-                        className="group px-6 lg:px-8 py-2.5 lg:py-3 text-xs font-light tracking-[0.15em] lg:tracking-[0.2em] uppercase border border-[#D4B78F]/30 text-[#D4B78F] transition-all duration-500 flex items-center gap-3 hover:border-[#D4B78F] hover:gap-5"
-                        whileHover={{
-                          boxShadow: "0 0 15px rgba(212, 183, 143, 0.15)",
-                        }}
-                        whileTap={{ scale: 0.98 }}
-                      >
-                        View Collection
-                        <ArrowRight className="w-4 h-4 transition-transform duration-500" />
-                      </motion.button>
+                      <Link href={"#collection"}>
+                        <motion.button
+                          className="group px-6 lg:px-8 py-2.5 lg:py-3 text-xs font-light tracking-[0.15em] lg:tracking-[0.2em] uppercase border border-[#D4B78F]/30 text-[#D4B78F] transition-all duration-500 flex items-center gap-3 hover:border-[#D4B78F] hover:gap-5"
+                          whileHover={{
+                            boxShadow: "0 0 15px rgba(212, 183, 143, 0.15)",
+                          }}
+                          whileTap={{ scale: 0.98 }}
+                        >
+                          View Collection
+                          <ArrowRight className="w-4 h-4 transition-transform duration-500" />
+                        </motion.button>
+                      </Link>
                     </motion.div>
                   </div>
                 </motion.div>

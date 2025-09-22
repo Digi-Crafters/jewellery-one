@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Jwelsy One - Exquisite Handcrafted Jewelry",
+  title: "Jewelry One - Exquisite Handcrafted Jewelry",
   description:
     " Discover timeless elegance with Jewelry One. Explore our exclusive collection of handcrafted jewelry, designed to captivate and inspire.",
 };
