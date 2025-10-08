@@ -1,6 +1,5 @@
 import AboutUs from "@/components/AboutUs";
 import Collectoins from "@/components/Collectoins";
-import ContactUs from "@/components/ContactUs";
 import FeaturedCollection from "@/components/FeaturedCollection";
 import Hero from "@/components/Hero";
 
@@ -13,7 +12,6 @@ const page = () => {
       <FeaturedCollection />
       <Collectoins />
       <AboutUs />
-      <ContactUs />
     </div>
   );
 };

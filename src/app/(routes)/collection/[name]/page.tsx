@@ -34,9 +34,6 @@ const CollectionPage = ({ params }: { params: { name: string } }) => {
     Record<string, number>
   >({});
   const [wishlist, setWishlist] = useState<string[]>([]);
-
-  // Find the collection based on the name
-  console.log(params.name);
   const collection = collectionsData.collections.find(
     (c: { id: string }) => c.id === params.name
   );
@@ -102,7 +99,7 @@ const CollectionPage = ({ params }: { params: { name: string } }) => {
           transition={{ duration: 0.6 }}
           className="relative z-20 flex items-center justify-between p-8"
         >
-          <Link href="/collections">
+          <Link href="/collection">
             <motion.button
               className="flex items-center gap-3 px-6 py-3 border border-white/20 text-white hover:border-[#D4B78F] hover:text-[#D4B78F] transition-all duration-300"
               whileHover={{ scale: 1.02 }}

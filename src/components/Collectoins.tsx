@@ -46,7 +46,10 @@ const Collections = () => {
   };
 
   return (
-    <section className="bg-gradient-to-b from-black via-[#0A0A0A] to-[#1A1A1A] py-24 overflow-hidden" id="collection">
+    <section
+      className="bg-gradient-to-b from-black via-[#0A0A0A] to-[#1A1A1A] py-24 overflow-hidden"
+      id="collection"
+    >
       <div className="max-w-7xl mx-auto px-8">
         {/* Header */}
         <motion.div
@@ -278,17 +281,6 @@ const Collections = () => {
               Can&apos;t find what you&apos;re looking for? Our master craftsmen
               can create bespoke pieces tailored to your vision and desires.
             </p>
-
-            <motion.button
-              className="group px-8 py-3.5 text-xs font-light tracking-[0.2em] uppercase border border-[#D4B78F]/40 text-[#D4B78F] transition-all duration-500 flex items-center gap-3 hover:border-[#D4B78F] hover:gap-5 mx-auto"
-              whileHover={{
-                boxShadow: "0 0 20px rgba(212, 183, 143, 0.2)",
-              }}
-              whileTap={{ scale: 0.98 }}
-            >
-              Custom Design Service
-              <ArrowRight className="w-4 h-4 transition-transform duration-500" />
-            </motion.button>
           </div>
         </motion.div>
       </div>
